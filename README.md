@@ -74,7 +74,8 @@ Every request passes through the same pipeline:
 
 Three tables in SQL Server, created by the EF Core migration `InitialCreate`:
 
-![ER diagram](Documentation/images/er-diagram.png)
+<img width="2000" height="1080" alt="image" src="https://github.com/user-attachments/assets/59dfa2bd-0328-48b5-9794-fc7165144a52" />
+
 
 **Design decisions:**
 - **Enums are stored as text** (`'Completed'`, `'High'`, `'Admin'`), so the data is readable in SQL.
@@ -167,7 +168,8 @@ dotnet test Backend/TaskManagement.slnx
 
 ## 🌿 Git workflow
 
-![Git branching strategy](Documentation/images/git-branching.png)
+<img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/8bad6f26-af69-4041-b51f-6e06e5b3ee3c" />
+
 
 | Branch | Purpose |
 |---|---|
@@ -183,7 +185,8 @@ These screenshots were taken while each milestone was being built and verified.
 
 **Solution created, all three projects build (Milestone 1)**
 
-![Build succeeded](Documentation/images/screenshot-build-succeeded.png)
+<img width="2000" height="720" alt="image" src="https://github.com/user-attachments/assets/31870de4-ac22-4617-bf0b-e2870b0956d2" />
+
 
 **Database created by the EF Core migration, seed tasks queried with `sqlcmd` (Milestone 2)**
 
