@@ -5,7 +5,8 @@
 
 A web-based task management system where users organize and track their tasks. This submission contains the complete Month 1 backend: an ASP.NET Core Web API with SQL Server, JWT authentication with Admin/User roles, full task CRUD, Serilog logging, global exception handling, and 52 xUnit tests.
 
-![Month 1 progress](Documentation/images/month1-progress.png)
+<img width="1512" height="786" alt="image" src="https://github.com/user-attachments/assets/18a23e98-80fe-425e-b12c-701c6c1f9a8a" />
+
 
 ---
 
