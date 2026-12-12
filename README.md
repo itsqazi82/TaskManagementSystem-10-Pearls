@@ -54,7 +54,8 @@ A web-based task management system where users organize and track their tasks. T
 
 The backend uses a layered (clean) architecture. Each project has one responsibility, and the business rules in **Core** don't depend on the database or the web framework, so they are unit-tested with mocks.
 
-![Layered architecture](Documentation/images/architecture.png)
+<img width="1456" height="815" alt="image" src="https://github.com/user-attachments/assets/cf047eaa-c296-4272-b061-151ce5349de0" />
+
 
 | Project | Responsibility |
 |---|---|
@@ -64,7 +65,8 @@ The backend uses a layered (clean) architecture. Each project has one responsibi
 
 Every request passes through the same pipeline:
 
-![Request flow](Documentation/images/request-flow.png)
+<img width="2200" height="660" alt="image" src="https://github.com/user-attachments/assets/4c4ca2cb-8ead-469d-804d-44dea02f01ae" />
+
 
 ---
 
