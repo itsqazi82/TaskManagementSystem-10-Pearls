@@ -185,7 +185,7 @@ These screenshots were taken while each milestone was being built and verified.
 
 **Solution created, all three projects build (Milestone 1)**
 
-<img width="2000" height="720" alt="image" src="https://github.com/user-attachments/assets/31870de4-ac22-4617-bf0b-e2870b0956d2" />
+
 
 
 **Database created by the EF Core migration, seed tasks queried with `sqlcmd` (Milestone 2)**
@@ -248,7 +248,7 @@ The dated history is in the [Progress Report](Documentation/Progress_Report.md) 
 
 ## 🗺 Roadmap: remaining 4 weeks
 
-![Roadmap](Documentation/images/roadmap.png)
+
 
 | Week | Dates | Deliverables |
 |---|---|---|
