@@ -190,15 +190,12 @@ These screenshots were taken while each milestone was being built and verified.
 
 **Database created by the EF Core migration, seed tasks queried with `sqlcmd` (Milestone 2)**
 
-![Database seed data](Documentation/images/screenshot-database-seed-data.png)
 
 **Feature branch merged into `develop` with `--no-ff` (Milestone 2)**
 
-![Git branch graph](Documentation/images/screenshot-git-branch-graph.png)
 
 **Swagger UI showing the Task CRUD endpoints (Milestone 3)**
 
-![Swagger task endpoints](Documentation/images/screenshot-swagger-task-api.png)
 
 > Milestone 4 adds the Auth, Dashboard, Users and Categories endpoints, plus an **Authorize** button for the JWT, to this same Swagger page.
 
