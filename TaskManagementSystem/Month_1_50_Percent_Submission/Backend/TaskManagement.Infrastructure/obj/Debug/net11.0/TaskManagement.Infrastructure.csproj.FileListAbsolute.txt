@@ -1,0 +1,15 @@
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\bin\Debug\net11.0\TaskManagement.Infrastructure.deps.json
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\bin\Debug\net11.0\TaskManagement.Infrastructure.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\bin\Debug\net11.0\TaskManagement.Infrastructure.pdb
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\bin\Debug\net11.0\TaskManagement.Core.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\bin\Debug\net11.0\TaskManagement.Core.pdb
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.AssemblyInfo.cs
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskMana.BCA0E1A6.Up2Date
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\refint\TaskManagement.Infrastructure.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\TaskManagement.Infrastructure.pdb
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Infrastructure\obj\Debug\net11.0\ref\TaskManagement.Infrastructure.dll

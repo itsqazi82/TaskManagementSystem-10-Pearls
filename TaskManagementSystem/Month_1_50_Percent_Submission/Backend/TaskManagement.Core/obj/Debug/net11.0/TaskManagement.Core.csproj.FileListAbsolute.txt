@@ -1,0 +1,12 @@
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\bin\Debug\net11.0\TaskManagement.Core.deps.json
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\bin\Debug\net11.0\TaskManagement.Core.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\bin\Debug\net11.0\TaskManagement.Core.pdb
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskManagement.Core.AssemblyInfoInputs.cache
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskManagement.Core.AssemblyInfo.cs
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskManagement.Core.csproj.CoreCompileInputs.cache
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskManagement.Core.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\refint\TaskManagement.Core.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskManagement.Core.pdb
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\ref\TaskManagement.Core.dll
+C:\Projects\TaskManagementSystem\Month_1_50_Percent_Submission\Backend\TaskManagement.Core\obj\Debug\net11.0\TaskMana.2D00F74B.Up2Date
